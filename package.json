@@ -1,0 +1,12 @@
+{
+  "name": "the-atelier-eugene",
+  "version": "1.0.0",
+  "description": "The Atelier Eugene — local salon website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
